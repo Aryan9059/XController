@@ -6,7 +6,7 @@ Turn your Android phone into a game controller for your Windows PC. It connects 
 
 ### [⬇ Download for Windows](https://github.com/Aryan9059/XController/releases/latest/download/XController.exe)
 
-One file, about 73 MB. Nothing else to download. The phone app is coming to Google Play.
+One file, about 73 MB. Nothing else to download. Then get the phone app [on Google Play](https://play.google.com/store/apps/details?id=com.jeblabs.xcontroller).
 
 | You need | |
 | --- | --- |
@@ -19,7 +19,7 @@ One file, about 73 MB. Nothing else to download. The phone app is coming to Goog
 ![Open both. Play. The phone app beside the Windows app, which says Connected.](images/connect.png)
 
 1. **Set up the PC, once.** Open `XController.exe` and click **Install driver**. Choose **Yes** when Windows asks.
-2. **Get the phone app.** Install XController on your phone and open it.
+2. **Get the phone app.** Install XController from [Google Play](https://play.google.com/store/apps/details?id=com.jeblabs.xcontroller) and open it.
 3. **Tap your PC.** With both on the same Wi-Fi, your PC appears under **Nearby PCs**.
 4. **Play.** Leave the PC app open and start any game that supports Xbox controllers.
 
